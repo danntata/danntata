@@ -1,10 +1,10 @@
 ### Hi, I'm Yesufu Danjuma Muritala 👋
 
-**Cyber Security Architect & Chief Information Security Officer** · CISM · AWS Certified Security – Specialty · ISO/IEC 27001:2022 Lead Implementer · CompTIA CySA+
+**Cybersecurity Architect & Engineer · AI Security & AI Engineering** · CISM · AWS Certified Security – Specialty · ISO/IEC 27001:2022 Lead Implementer · CompTIA CySA+
 
-8+ years designing, engineering and governing security in regulated financial services: cloud security and Zero Trust, DevSecOps, SOC/SOAR, and ISO 27001 / PCI DSS governance.
+10+ years in cybersecurity and IT, from hands-on engineering to CISO, across financial services, technology, telecommunications and consulting: cloud security and Zero Trust, DevSecOps, SOC/SOAR, ISO 27001 / PCI DSS governance, and agentic AI systems and MCP servers.
 
-The projects below are lab rebuilds of the controls I work with day to day. Each one ships with **evidence you can verify**: CI runs, tests, scanner reports and sample outputs.
+The projects below are lab rebuilds of controls I have worked with professionally. Each one ships with **evidence you can verify**: CI runs, tests, scanner reports and sample outputs.
 
 🌐 **Portfolio:** https://danntata.github.io · 💼 **LinkedIn:** https://www.linkedin.com/in/danndantata
 
@@ -17,6 +17,7 @@ The projects below are lab rebuilds of the controls I work with day to day. Each
 
 **More projects**
 
+- [**Harmony**](https://github.com/danntata/harmony): multi-agent AI research platform built around the open-source TradingAgents engine, with a token-protected MCP server tested to expose no trade-execution tool (paper trading only)
 - [**Job-Copilot**](https://github.com/danntata/job-copilot): self-hosted agentic AI platform (Claude Code + custom MCP servers) that finds, scores and tailors job applications, with fact-locking guardrails and human approval
 - [**DoH-Security-Analysis-Tool**](https://github.com/danntata/DoH-Security-Analysis-Tool): real-time DNS-over-HTTPS detection and DNS attack analysis (FastAPI, React, WebSockets)
 - [**Active-Directory-Manager**](https://github.com/danntata/Active-Directory-Manager): Windows Server 2022 AD console over WinRM/PowerShell with backup and restore scheduling
